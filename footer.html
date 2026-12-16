@@ -1,20 +1,21 @@
-<footer class="changed-footer">
-<style>
-.changed-footer{background:#171512;color:#f1e7d7;padding:40px 28px 18px;border-top:3px solid #d8b85e;text-align:left;font-family:Arial,Helvetica,sans-serif;box-sizing:border-box}
-.changed-footer *{box-sizing:border-box}.changed-footer .cf-grid{max-width:1280px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr 1.15fr .8fr;gap:34px;align-items:start}
-.changed-footer .cf-brand h2{font:700 31px/1.15 Georgia,serif;color:#fff;margin:0 0 14px}.changed-footer .cf-sub{font:16px/1.6 Georgia,serif;color:#e0d4c2;margin:0 0 12px}
-.changed-footer .cf-heading{font:700 11px/1.4 Arial,sans-serif;letter-spacing:1.7px;text-transform:uppercase;color:#d8b85e;margin:4px 0 12px}
-.changed-footer .cf-links{display:flex;flex-direction:column;gap:9px}.changed-footer .cf-links a{font:14px/1.4 Arial,sans-serif;color:#e4ddd3;text-decoration:none}
-.changed-footer .cf-links a:hover{color:#f0d98c}.changed-footer .cf-chapters{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}.changed-footer .cf-chapters h3{grid-column:1/-1}
-.changed-footer .cf-bottom{grid-column:1/-1;margin:5px 0 0;padding-top:16px;border-top:1px solid rgba(216,184,94,.35);display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;color:#b9b0a4;font-size:12px}
-.changed-footer .cf-bottom a{color:#e2c36b;text-decoration:none}
-@media(max-width:980px){.changed-footer .cf-grid{grid-template-columns:1fr 1fr;gap:26px}.changed-footer .cf-brand,.changed-footer .cf-bottom{grid-column:1/-1}}
-@media(max-width:560px){.changed-footer{padding:30px 20px 16px}.changed-footer .cf-grid{grid-template-columns:1fr;gap:22px}.changed-footer .cf-brand,.changed-footer .cf-bottom{grid-column:auto}.changed-footer .cf-chapters{grid-template-columns:1fr 1fr}.changed-footer .cf-bottom{flex-direction:column}}
-</style>
-<div class="cf-grid">
-<section class="cf-brand"><h2>Changed</h2><p class="cf-sub">Following Jesus Christ Through Genuine Transformation</p><p class="cf-sub">A journey of faith, a life transformed, and a purpose revealed through the grace of Jesus Christ.</p><p class="cf-sub"><em>“Being confident of this very thing, that He which hath begun a good work in you will perform it until the day of Jesus Christ.”</em><br>Philippians 1:6</p></section>
-<nav><h3 class="cf-heading">Explore the Book</h3><div class="cf-links"><a href="index.html">Home</a><a href="about.html">About the Book</a><a href="contents.html">Contents</a><a href="preface.html">Preface</a><a href="author.html">About the Author</a><a href="authors-note.html">Author’s Note</a><a href="contact.html">Contact</a></div></nav>
-<nav class="cf-links" aria-label="Read the book"><h3>Read the Book</h3><a href="contents.html">Table of Contents</a></nav>
-<nav><h3 class="cf-heading">Legal &amp; Policies</h3><div class="cf-links"><a href="copyright.html">Copyright</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div></nav>
-<div class="cf-bottom"><span>© 2026 Bradley Hobbs. All rights reserved.</span><span>Designed by <a href="https://brad-hobbswd.github.io/brad-hobbswd/" target="_blank" rel="noopener noreferrer">Brad Hobbs Web Design</a></span></div>
-</div></footer>
+<footer class="book-footer-standard"><div class="bfs-grid">
+ <section class="bfs-brand"><a class="bfs-title" href="index.html">Changed</a><p class="bfs-tag">Following Jesus Christ Through Genuine Transformation</p><p class="bfs-author">A book by Bradley Hobbs</p></section>
+ <nav class="bfs-column" aria-label="Explore"><h3>Explore</h3><a href="index.html">Home</a><a href="about.html">About the Book</a><a href="author.html">About the Author</a><a href="authors-note.html">Author’s Note</a></nav>
+ <nav class="bfs-column" aria-label="Continue reading"><h3>Continue Reading</h3><a href="contents.html">Table of Contents</a><a href="preface.html">Preface</a></nav>
+ <nav class="bfs-column" aria-label="Legal and policies"><h3>Legal &amp; Policies</h3><a href="copyright.html">Copyright</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+ <div class="bfs-bottom"><span>© 2026 Bradley Hobbs. All rights reserved.</span><span>Designed by Brad Hobbs Web Design</span></div>
+ </div></footer>
+ <style>
+ .book-footer-standard{width:100%;margin:0;padding:40px 28px 18px;background:#17243b;border-top:3px solid #d8b85e;color:#f4f1f8;font-family:Arial,Helvetica,sans-serif;text-align:left;box-sizing:border-box}
+ .book-footer-standard *{box-sizing:border-box}.book-footer-standard .bfs-grid{width:min(100%,1280px);margin:0 auto;display:grid;grid-template-columns:1.25fr .85fr .9fr .9fr;gap:34px;align-items:start}
+ .book-footer-standard .bfs-title{display:block;color:#ffffff;font:700 30px/1.15 Georgia,'Times New Roman',serif;text-decoration:none}
+ .book-footer-standard .bfs-tag{margin:14px 0;color:#f4f1f8;font:16px/1.6 Georgia,'Times New Roman',serif}
+ .book-footer-standard .bfs-author{margin:0;color:#e2c36b;font:700 10px/1.6 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+ .book-footer-standard .bfs-column{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+ .book-footer-standard h3{margin:4px 0 10px;color:#e2c36b;font:700 11px/1.4 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+ .book-footer-standard .bfs-column a{color:#f4f1f8;font:14px/1.45 Arial,sans-serif;text-decoration:none}
+ .book-footer-standard .bfs-column a:hover{color:#e2c36b}
+ .book-footer-standard .bfs-bottom{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px;margin-top:5px;padding-top:16px;border-top:1px solid #d8b85e66;color:#d2d5df;font:12px/1.5 Arial,sans-serif}
+ @media(max-width:900px){.book-footer-standard .bfs-grid{grid-template-columns:1fr 1fr;gap:26px}.book-footer-standard .bfs-brand,.book-footer-standard .bfs-bottom{grid-column:1/-1}}
+ @media(max-width:560px){.book-footer-standard{padding:30px 20px 16px}.book-footer-standard .bfs-grid{grid-template-columns:1fr;gap:22px}.book-footer-standard .bfs-brand,.book-footer-standard .bfs-bottom{grid-column:auto}.book-footer-standard .bfs-title{font-size:27px}.book-footer-standard .bfs-bottom{align-items:flex-start;flex-direction:column}}
+ </style>
