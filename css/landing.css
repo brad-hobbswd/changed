@@ -2304,3 +2304,10 @@ footer .copyright span{display:inline;}
    font-size:.82rem !important;
  }
 }
+
+
+/* Tighten the homepage transition into the shared footer */
+#changed-footer{margin:0!important;padding:0!important;line-height:normal}
+#changed-footer .book-footer-standard{margin:0!important}
+body.home-page .chapter-navigation{margin-bottom:0!important;padding-bottom:24px!important}
+@media(max-width:760px){body.home-page .chapter-navigation{padding-bottom:18px!important}}
